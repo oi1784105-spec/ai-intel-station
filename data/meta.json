@@ -1,41 +1,13 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261128T034646Z-214e38",
-  "last_run_at": "2026-11-28T03:46:46Z",
-  "last_success_at": "2026-11-28T03:46:46Z",
-  "total_articles": 2598,
+  "last_run_id": "20261129T025343Z-a65b7e",
+  "last_run_at": "2026-11-29T02:53:43Z",
+  "last_success_at": "2026-11-29T02:53:43Z",
+  "total_articles": 2541,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
-    {
-      "article_id": "35f2c52ecd2f275f",
-      "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
-      "url": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": null,
-      "score": 5.739,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "8d26383da474df55",
-      "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
-      "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261127/6b093cbb909df.jpg?imageMogr2/quality/90",
-      "score": 5.694,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
     {
       "article_id": "cfd4354afa14004f",
       "title": "Measuring how AI agents handle everyday wet-lab science",
@@ -67,15 +39,44 @@
       "independent_sources": 1
     },
     {
-      "article_id": "f6ca4490be812b5a",
-      "title": "微信开源 WeMM-Ecom：多模态基础模型家族、基于真实电商需求驱动",
-      "url": "https://www.oschina.net/news/503871",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
+      "article_id": "35f2c52ecd2f275f",
+      "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
+      "url": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
       "image_url": null,
-      "score": 5.458,
+      "score": 5.258,
       "reasons": [
-        "命中多重信号：发布/上线、开源"
+        "命中多重信号：发布/上线、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "35ff29f694098762",
+      "title": "Tencent Launches Hy4, One of the Leading Open-Source AI Models",
+      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.238,
+      "reasons": [
+        "命中多重信号：发布/上线、开源",
+        "HN 95 分 · 4 评论"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "8d26383da474df55",
+      "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
+      "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261127/6b093cbb909df.jpg?imageMogr2/quality/90",
+      "score": 5.213,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
