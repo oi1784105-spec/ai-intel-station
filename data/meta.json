@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261129T025343Z-a65b7e",
-  "last_run_at": "2026-11-29T02:53:43Z",
-  "last_success_at": "2026-11-29T02:53:43Z",
-  "total_articles": 2541,
+  "last_run_id": "20261130T031345Z-948f7e",
+  "last_run_at": "2026-11-30T03:13:45Z",
+  "last_success_at": "2026-11-30T03:13:45Z",
+  "total_articles": 2466,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
@@ -39,15 +39,15 @@
       "independent_sources": 1
     },
     {
-      "article_id": "35f2c52ecd2f275f",
-      "title": "美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家",
-      "url": "https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
+      "article_id": "02a9afa7ac4f392a",
+      "title": "开源终端 uniTerm 2.0 发布：界面焕新五端支持，30+ 协议，30+ 数据库，内置 AI Agent",
+      "url": "https://www.oschina.net/news/503885",
+      "source_name": "开源中国",
+      "source_name_en": "OSChina",
       "image_url": null,
-      "score": 5.258,
+      "score": 5.398,
       "reasons": [
-        "命中多重信号：发布/上线、安全"
+        "命中多重信号：发布/上线、开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
@@ -68,15 +68,15 @@
       "independent_sources": 1
     },
     {
-      "article_id": "8d26383da474df55",
-      "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
-      "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261127/6b093cbb909df.jpg?imageMogr2/quality/90",
-      "score": 5.213,
+      "article_id": "00d9fb80f81bfeac",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.015,
       "reasons": [
-        "命中多重信号：发布/上线、安全"
+        "社区热度 244 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
