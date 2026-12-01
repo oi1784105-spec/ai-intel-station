@@ -1,51 +1,21 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261130T031345Z-948f7e",
-  "last_run_at": "2026-11-30T03:13:45Z",
-  "last_success_at": "2026-11-30T03:13:45Z",
-  "total_articles": 2466,
+  "last_run_id": "20261201T102853Z-a73da7",
+  "last_run_at": "2026-12-01T10:28:53Z",
+  "last_success_at": "2026-12-01T10:28:53Z",
+  "total_articles": 2555,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "cfd4354afa14004f",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
+      "article_id": "c76818df85748fab",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "source_name": "量子位",
+      "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.5,
-      "reasons": [
-        "命中多重信号：发布/上线、基准/榜单",
-        "官方一手来源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "f93567576105c713",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
-      "image_url": null,
-      "score": 5.5,
-      "reasons": [
-        "命中多重信号：发布/上线、监管/政策",
-        "官方一手来源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "02a9afa7ac4f392a",
-      "title": "开源终端 uniTerm 2.0 发布：界面焕新五端支持，30+ 协议，30+ 数据库，内置 AI Agent",
-      "url": "https://www.oschina.net/news/503885",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.398,
+      "score": 6.287,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
@@ -53,30 +23,58 @@
       "independent_sources": 1
     },
     {
-      "article_id": "35ff29f694098762",
-      "title": "Tencent Launches Hy4, One of the Leading Open-Source AI Models",
-      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
+      "article_id": "55ddde73d91cda0e",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source_name": "TechCrunch AI",
+      "source_name_en": "TechCrunch AI",
       "image_url": null,
-      "score": 5.238,
+      "score": 6.002,
       "reasons": [
-        "命中多重信号：发布/上线、开源",
-        "HN 95 分 · 4 评论"
+        "2 个独立来源同时报道",
+        "涉及发布/上线"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "69af8e321b485733",
+      "title": "百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑",
+      "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": null,
+      "score": 5.953,
+      "reasons": [
+        "命中多重信号：发布/上线、开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "00d9fb80f81bfeac",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.015,
+      "article_id": "52394f6df258b357",
+      "title": "热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测",
+      "url": "https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261201/6b0e35f3b98d7.jpg?imageMogr2/quality/90",
+      "score": 5.941,
       "reasons": [
-        "社区热度 244 分"
+        "命中多重信号：发布/上线、基准/榜单"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "325346ffa497d2a1",
+      "title": "DeepSeek 让 AI 管理 AI，我们实测了super-agent：谁来监督AI「总管」？",
+      "url": "https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261201/6b0e351f97b9a.jpg?imageMogr2/quality/90",
+      "score": 5.94,
+      "reasons": [
+        "命中多重信号：开源、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
