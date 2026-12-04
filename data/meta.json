@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261203T212400Z-5634c6",
-  "last_run_at": "2026-12-03T21:24:00Z",
-  "last_success_at": "2026-12-03T21:24:00Z",
-  "total_articles": 2546,
+  "last_run_id": "20261204T105742Z-6f3daa",
+  "last_run_at": "2026-12-04T10:57:42Z",
+  "last_success_at": "2026-12-04T10:57:42Z",
+  "total_articles": 2543,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
@@ -15,7 +15,7 @@
       "source_name": "少数派",
       "source_name_en": "Sspai",
       "image_url": null,
-      "score": 6.862,
+      "score": 6.58,
       "reasons": [
         "3 个独立来源同时报道",
         "涉及发布/上线、安全"
@@ -24,27 +24,41 @@
       "independent_sources": 3
     },
     {
-      "article_id": "5e9b94089fff494c",
-      "title": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
-      "url": "https://arxiv.org/abs/2612.02810",
-      "source_name": "arXiv cs.AI",
-      "source_name_en": "arXiv cs.AI",
-      "image_url": null,
-      "score": 5.608,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "9b3953c4af5fc7d3",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "article_id": "e314805596c6f564",
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "url": "https://www.qbitai.com/2026/12/514932.html",
       "source_name": "量子位",
       "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.587,
+      "score": 6.303,
+      "reasons": [
+        "命中多重信号：开源、融资/并购"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "2289e7f5e2405dfb",
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国 AI",
+      "source_name_en": "InfoQ China",
+      "image_url": null,
+      "score": 6.126,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "d87f7cd9a6def3bb",
+      "title": "MiniMax M4模型上架百度词元所",
+      "url": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": null,
+      "score": 6.037,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
@@ -52,31 +66,15 @@
       "independent_sources": 1
     },
     {
-      "article_id": "cfd4354afa14004f",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
-      "image_url": null,
-      "score": 5.5,
+      "article_id": "709c7f0ed25f4059",
+      "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
+      "url": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261204/6b1220846197c.jpg?imageMogr2/quality/90",
+      "score": 5.917,
       "reasons": [
-        "命中多重信号：发布/上线、基准/榜单",
-        "官方一手来源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "f93567576105c713",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
-      "image_url": null,
-      "score": 5.5,
-      "reasons": [
-        "命中多重信号：发布/上线、监管/政策",
-        "官方一手来源"
+        "命中多重信号：发布/上线、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
