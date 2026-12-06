@@ -1,27 +1,55 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261205T032725Z-306ad5",
-  "last_run_at": "2026-12-05T03:27:25Z",
-  "last_success_at": "2026-12-05T03:27:25Z",
-  "total_articles": 2504,
+  "last_run_id": "20261206T030358Z-8e64c3",
+  "last_run_at": "2026-12-06T03:03:58Z",
+  "last_success_at": "2026-12-06T03:03:58Z",
+  "total_articles": 2442,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "f4b90ed7f01f594c",
-      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-      "url": "https://sspai.com/post/119930",
-      "source_name": "少数派",
-      "source_name_en": "Sspai",
+      "article_id": "d6df8aaba5c3494a",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国 AI",
+      "source_name_en": "InfoQ China",
       "image_url": null,
-      "score": 6.236,
+      "score": 6.249,
       "reasons": [
-        "3 个独立来源同时报道",
-        "涉及发布/上线、安全"
+        "命中多重信号：发布/上线、安全"
       ],
-      "cluster_size": 3,
-      "independent_sources": 3
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "819f28e69b8a52d5",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source_name": "OpenAI News",
+      "source_name_en": "OpenAI News",
+      "image_url": null,
+      "score": 5.857,
+      "reasons": [
+        "2 个独立来源同时报道",
+        "官方一手来源"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "af1676594605dc67",
+      "title": "Edge AI Daily 早报（12月6日）",
+      "url": "https://www.tmtpost.com/8230339.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
+      "image_url": null,
+      "score": 5.623,
+      "reasons": [
+        "命中多重信号：融资/并购、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
     },
     {
       "article_id": "e314805596c6f564",
@@ -30,7 +58,7 @@
       "source_name": "量子位",
       "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.959,
+      "score": 5.467,
       "reasons": [
         "命中多重信号：开源、融资/并购"
       ],
@@ -38,43 +66,16 @@
       "independent_sources": 1
     },
     {
-      "article_id": "2289e7f5e2405dfb",
-      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国 AI",
-      "source_name_en": "InfoQ China",
+      "article_id": "bcd077b20f26f0bb",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.782,
+      "score": 5.465,
       "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "d87f7cd9a6def3bb",
-      "title": "MiniMax M4模型上架百度词元所",
-      "url": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": null,
-      "score": 5.694,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "709c7f0ed25f4059",
-      "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
-      "url": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261204/6b1220846197c.jpg?imageMogr2/quality/90",
-      "score": 5.574,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
+        "社区热度 268 分",
+        "涉及基准/榜单"
       ],
       "cluster_size": 1,
       "independent_sources": 1
