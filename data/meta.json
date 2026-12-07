@@ -1,13 +1,42 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261206T030358Z-8e64c3",
-  "last_run_at": "2026-12-06T03:03:58Z",
-  "last_success_at": "2026-12-06T03:03:58Z",
-  "total_articles": 2442,
+  "last_run_id": "20261207T030638Z-3a1885",
+  "last_run_at": "2026-12-07T03:06:38Z",
+  "last_success_at": "2026-12-07T03:06:38Z",
+  "total_articles": 2373,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
+    {
+      "article_id": "f2d94beae2b6d679",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.993,
+      "reasons": [
+        "社区热度 808 分",
+        "涉及开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "73c1fbd167bf1b05",
+      "title": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
+      "url": "https://www.oschina.net/news/504101",
+      "source_name": "开源中国",
+      "source_name_en": "OSChina",
+      "image_url": null,
+      "score": 5.797,
+      "reasons": [
+        "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
     {
       "article_id": "d6df8aaba5c3494a",
       "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
@@ -15,7 +44,7 @@
       "source_name": "InfoQ 中国 AI",
       "source_name_en": "InfoQ China",
       "image_url": null,
-      "score": 6.249,
+      "score": 5.748,
       "reasons": [
         "命中多重信号：发布/上线、安全"
       ],
@@ -23,59 +52,29 @@
       "independent_sources": 1
     },
     {
-      "article_id": "819f28e69b8a52d5",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
+      "article_id": "5ab3f270b916ff62",
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "url": "https://sspai.com/post/120108",
+      "source_name": "少数派",
+      "source_name_en": "Sspai",
       "image_url": null,
-      "score": 5.857,
+      "score": 5.574,
       "reasons": [
-        "2 个独立来源同时报道",
-        "官方一手来源"
+        "命中多重信号：发布/上线、安全"
       ],
-      "cluster_size": 2,
-      "independent_sources": 2
+      "cluster_size": 1,
+      "independent_sources": 1
     },
     {
-      "article_id": "af1676594605dc67",
-      "title": "Edge AI Daily 早报（12月6日）",
-      "url": "https://www.tmtpost.com/8230339.html",
+      "article_id": "6319aea9c00eeb40",
+      "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
+      "url": "https://www.tmtpost.com/8230842.html",
       "source_name": "钛媒体",
       "source_name_en": "TMTPost",
-      "image_url": null,
-      "score": 5.623,
+      "image_url": "https://images.tmtpost.com/uploads/images/2026/12/a340e34ed6c3479715a1be2232ba47f2_1796574456.jpg",
+      "score": 5.571,
       "reasons": [
-        "命中多重信号：融资/并购、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "e314805596c6f564",
-      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-      "url": "https://www.qbitai.com/2026/12/514932.html",
-      "source_name": "量子位",
-      "source_name_en": "QbitAI",
-      "image_url": null,
-      "score": 5.467,
-      "reasons": [
-        "命中多重信号：开源、融资/并购"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "bcd077b20f26f0bb",
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.465,
-      "reasons": [
-        "社区热度 268 分",
-        "涉及基准/榜单"
+        "命中多重信号：发布/上线、监管/政策"
       ],
       "cluster_size": 1,
       "independent_sources": 1
