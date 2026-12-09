@@ -1,13 +1,72 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261208T072736Z-347526",
-  "last_run_at": "2026-12-08T07:27:36Z",
-  "last_success_at": "2026-12-08T07:27:36Z",
-  "total_articles": 2443,
+  "last_run_id": "20261209T063128Z-aae338",
+  "last_run_at": "2026-12-09T06:31:28Z",
+  "last_success_at": "2026-12-09T06:31:28Z",
+  "total_articles": 2489,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
+    {
+      "article_id": "f0c810d0a53959ce",
+      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+      "url": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国 AI",
+      "source_name_en": "InfoQ China",
+      "image_url": null,
+      "score": 6.187,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "b1ee9570e8f1cac8",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "url": "https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261209/6b18c122411da.png?imageView2/2/w/740",
+      "score": 6.023,
+      "reasons": [
+        "命中多重信号：发布/上线、开源、基准/榜单"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "32a73805d6620782",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source_name": "OpenAI News",
+      "source_name_en": "OpenAI News",
+      "image_url": null,
+      "score": 5.939,
+      "reasons": [
+        "官方来源，涉及安全",
+        "官方一手来源",
+        "涉及安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "858dd5a4cd423f81",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source_name": "The Verge AI",
+      "source_name_en": "The Verge AI",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 5.889,
+      "reasons": [
+        "2 个独立来源同时报道",
+        "涉及监管/政策"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
     {
       "article_id": "ba3185ed11ae5a04",
       "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
@@ -15,65 +74,9 @@
       "source_name": "InfoQ 中国 AI",
       "source_name_en": "InfoQ China",
       "image_url": null,
-      "score": 6.199,
+      "score": 5.718,
       "reasons": [
         "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "9f4d02c551338741",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source_name": "TechCrunch AI",
-      "source_name_en": "TechCrunch AI",
-      "image_url": null,
-      "score": 6.036,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "8be3b953dd7b0e4c",
-      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
-      "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国 AI",
-      "source_name_en": "InfoQ China",
-      "image_url": null,
-      "score": 5.82,
-      "reasons": [
-        "命中多重信号：开源、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "d3a539a92afa11c6",
-      "title": "qKnow 智能体构建平台开源版 v2.4.5 发布：上线可视化系统配置，支持站点信息与品牌资源自定义",
-      "url": "https://www.oschina.net/news/504135",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.792,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "0ec1d8358d2ab02e",
-      "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
-      "url": "https://www.solidot.org/story?sid=86106",
-      "source_name": "Solidot",
-      "source_name_en": "Solidot",
-      "image_url": null,
-      "score": 5.748,
-      "reasons": [
-        "命中多重信号：发布/上线、开源、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
