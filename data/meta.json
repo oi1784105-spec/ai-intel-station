@@ -1,83 +1,82 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261210T101355Z-ea2307",
-  "last_run_at": "2026-12-10T10:13:55Z",
-  "last_success_at": "2026-12-10T10:13:55Z",
-  "total_articles": 2473,
+  "last_run_id": "20261211T112646Z-920aea",
+  "last_run_at": "2026-12-11T11:26:46Z",
+  "last_success_at": "2026-12-11T11:26:46Z",
+  "total_articles": 2484,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "858dd5a4cd423f81",
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "source_name": "The Verge AI",
-      "source_name_en": "The Verge AI",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 6.145,
-      "reasons": [
-        "3 个独立来源同时报道",
-        "涉及监管/政策"
-      ],
-      "cluster_size": 3,
-      "independent_sources": 3
-    },
-    {
-      "article_id": "a6715502800acac5",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://arxiv.org/abs/2612.13924",
-      "source_name": "arXiv cs.AI",
-      "source_name_en": "arXiv cs.AI",
-      "image_url": null,
-      "score": 5.841,
-      "reasons": [
-        "命中多重信号：开源、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "3506db21aad888b1",
-      "title": "OpenRoute 年度报告发布：Token 使用量暴涨至 3130 万亿、中国大模型领跑开源",
-      "url": "https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.751,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "ca703b2957d0a663",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
+      "article_id": "f41254cd83eb90ab",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.721,
+      "score": 5.969,
       "reasons": [
-        "社区热度 554 分",
+        "社区热度 508 分",
         "涉及开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "756019390af2caae",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "article_id": "3451670b86eef48c",
+      "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
+      "url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261211/6b1b4da84f38b.png?imageMogr2/quality/90",
+      "score": 5.888,
+      "reasons": [
+        "命中多重信号：发布/上线、融资/并购"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "28b5b20ebce7f2f6",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "source_name": "量子位",
+      "source_name_en": "QbitAI",
+      "image_url": null,
+      "score": 5.847,
+      "reasons": [
+        "命中多重信号：开源、基准/榜单"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "a89af57cf2dda5b6",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source_name": "Google AI Blog",
       "source_name_en": "Google AI Blog",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
-      "score": 5.691,
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+      "score": 5.666,
       "reasons": [
-        "官方来源，涉及监管/政策",
+        "官方来源，涉及发布/上线",
         "官方一手来源",
-        "涉及监管/政策"
+        "涉及发布/上线"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "0a8716aadd76c37d",
+      "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
+      "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261210/6b1aae05218aa.png?imageMogr2/quality/90",
+      "score": 5.65,
+      "reasons": [
+        "命中多重信号：发布/上线、融资/并购"
       ],
       "cluster_size": 1,
       "independent_sources": 1
