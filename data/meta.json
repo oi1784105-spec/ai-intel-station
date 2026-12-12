@@ -1,56 +1,13 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261211T112646Z-920aea",
-  "last_run_at": "2026-12-11T11:26:46Z",
-  "last_success_at": "2026-12-11T11:26:46Z",
-  "total_articles": 2484,
+  "last_run_id": "20261212T114444Z-c387a1",
+  "last_run_at": "2026-12-12T11:44:44Z",
+  "last_success_at": "2026-12-12T11:44:44Z",
+  "total_articles": 2454,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
-    {
-      "article_id": "f41254cd83eb90ab",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.969,
-      "reasons": [
-        "社区热度 508 分",
-        "涉及开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "3451670b86eef48c",
-      "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
-      "url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261211/6b1b4da84f38b.png?imageMogr2/quality/90",
-      "score": 5.888,
-      "reasons": [
-        "命中多重信号：发布/上线、融资/并购"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "28b5b20ebce7f2f6",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "source_name": "量子位",
-      "source_name_en": "QbitAI",
-      "image_url": null,
-      "score": 5.847,
-      "reasons": [
-        "命中多重信号：开源、基准/榜单"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
     {
       "article_id": "a89af57cf2dda5b6",
       "title": "New updates to SynthID Detector",
@@ -58,25 +15,70 @@
       "source_name": "Google AI Blog",
       "source_name_en": "Google AI Blog",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
-      "score": 5.666,
+      "score": 5.993,
       "reasons": [
-        "官方来源，涉及发布/上线",
+        "2 个独立来源同时报道",
         "官方一手来源",
         "涉及发布/上线"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "a0beaac744c1327e",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_name": "OpenAI News",
+      "source_name_en": "OpenAI News",
+      "image_url": null,
+      "score": 5.884,
+      "reasons": [
+        "2 个独立来源同时报道",
+        "官方一手来源"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "9a4edaca56c90c9e",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.725,
+      "reasons": [
+        "社区热度 958 分",
+        "涉及开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "0a8716aadd76c37d",
-      "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
-      "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+      "article_id": "f41254cd83eb90ab",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.66,
+      "reasons": [
+        "社区热度 1123 分",
+        "涉及开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "f8f93c3ec1f4459c",
+      "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+      "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
       "source_name": "雷锋网",
       "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261210/6b1aae05218aa.png?imageMogr2/quality/90",
-      "score": 5.65,
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261211/6b1bdea2397d1.jpg?imageMogr2/quality/90",
+      "score": 5.595,
       "reasons": [
-        "命中多重信号：发布/上线、融资/并购"
+        "命中多重信号：发布/上线、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
