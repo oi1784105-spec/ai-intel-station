@@ -1,21 +1,35 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261214T095330Z-c73b35",
-  "last_run_at": "2026-12-14T09:53:30Z",
-  "last_success_at": "2026-12-14T09:53:30Z",
-  "total_articles": 2413,
+  "last_run_id": "20261215T155713Z-0480be",
+  "last_run_at": "2026-12-15T15:57:13Z",
+  "last_success_at": "2026-12-15T15:57:13Z",
+  "total_articles": 2527,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "1a5844931a7ccce6",
-      "title": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
-      "url": "https://www.oschina.net/news/504285",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.732,
+      "article_id": "914da04e66df9c5a",
+      "title": "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1",
+      "url": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261215//6b21238e1e29b.jpg?imageMogr2/quality/90",
+      "score": 6.007,
+      "reasons": [
+        "命中多重信号：发布/上线、基准/榜单"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "46c4ffed38feab4a",
+      "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+      "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261215/6b2108ff8de2d.png?imageView2/2/w/740",
+      "score": 5.966,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
@@ -23,13 +37,27 @@
       "independent_sources": 1
     },
     {
-      "article_id": "b6da316488122f32",
-      "title": "Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能",
-      "url": "https://www.oschina.net/news/504278",
+      "article_id": "642a46a1fb37d239",
+      "title": "针对微软 IIS 漏洞的攻击在扩大",
+      "url": "https://www.solidot.org/story?sid=86170",
+      "source_name": "Solidot",
+      "source_name_en": "Solidot",
+      "image_url": null,
+      "score": 5.656,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "31ee4823b1415547",
+      "title": "qOntology 本体工程平台开源版 V1.1.6 发布：新增场景化模型调用配置，优化数据留存与任务管理体验",
+      "url": "https://www.oschina.net/news/504300",
       "source_name": "开源中国",
       "source_name_en": "OSChina",
       "image_url": null,
-      "score": 5.652,
+      "score": 5.519,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
@@ -37,43 +65,16 @@
       "independent_sources": 1
     },
     {
-      "article_id": "c6fda928dbf6822a",
-      "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
-      "url": "https://www.oschina.net/news/504262",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.378,
-      "reasons": [
-        "命中多重信号：发布/上线、开源、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "19c6a327d78a4daf",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source_name": "TechCrunch AI",
-      "source_name_en": "TechCrunch AI",
-      "image_url": null,
-      "score": 5.24,
-      "reasons": [
-        "2 个独立来源同时报道"
-      ],
-      "cluster_size": 2,
-      "independent_sources": 2
-    },
-    {
-      "article_id": "aa1b61e8b5e62ce3",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "article_id": "a23d8ac84e77d5f4",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.129,
+      "score": 5.516,
       "reasons": [
-        "社区热度 502 分"
+        "社区热度 214 分",
+        "涉及开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
