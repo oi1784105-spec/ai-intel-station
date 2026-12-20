@@ -1,13 +1,42 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261219T010352Z-912fbd",
-  "last_run_at": "2026-12-19T01:03:52Z",
-  "last_success_at": "2026-12-19T01:03:52Z",
-  "total_articles": 2528,
+  "last_run_id": "20261220T003444Z-a2cde8",
+  "last_run_at": "2026-12-20T00:34:44Z",
+  "last_success_at": "2026-12-20T00:34:44Z",
+  "total_articles": 2453,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
+    {
+      "article_id": "51792dbb71571bf7",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 6.578,
+      "reasons": [
+        "命中多重信号：发布/上线、开源",
+        "HN 92 分 · 28 评论"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "dbac23fc743de97b",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.372,
+      "reasons": [
+        "社区热度 997 分"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
     {
       "article_id": "d0c14dbf5a76a849",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -15,7 +44,7 @@
       "source_name": "OpenAI News",
       "source_name_en": "OpenAI News",
       "image_url": null,
-      "score": 5.678,
+      "score": 5.188,
       "reasons": [
         "官方来源，涉及融资/并购",
         "官方一手来源",
@@ -25,57 +54,29 @@
       "independent_sources": 1
     },
     {
-      "article_id": "66f4ddbcb29e7cfe",
-      "title": "MDSS v0.5.0 发布：让 AI 照着内部后台，直接写出 Vue 与 AntD",
-      "url": "https://www.oschina.net/news/504396",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
+      "article_id": "d28a5b66f5ed3121",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.524,
+      "score": 5.136,
       "reasons": [
-        "命中多重信号：发布/上线、开源、安全"
+        "社区热度 365 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "645675401c5f2ff0",
-      "title": "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展",
-      "url": "https://www.oschina.net/news/504390",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
+      "article_id": "23904829fbf7a2e6",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.438,
+      "score": 5.115,
       "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "7e4d63ac642a8847",
-      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
-      "url": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261217/6b23b0f00656c.png?imageView2/2/w/740",
-      "score": 5.285,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "45c72441b67245e4",
-      "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
-      "url": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": null,
-      "score": 5.25,
-      "reasons": [
-        "命中多重信号：安全、基准/榜单"
+        "社区热度 199 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
