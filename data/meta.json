@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261220T003444Z-a2cde8",
-  "last_run_at": "2026-12-20T00:34:44Z",
-  "last_success_at": "2026-12-20T00:34:44Z",
-  "total_articles": 2453,
+  "last_run_id": "20261221T005851Z-83fa47",
+  "last_run_at": "2026-12-21T00:58:51Z",
+  "last_success_at": "2026-12-21T00:58:51Z",
+  "total_articles": 2396,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
@@ -15,68 +15,66 @@
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 6.578,
+      "score": 6.078,
       "reasons": [
         "命中多重信号：发布/上线、开源",
-        "HN 92 分 · 28 评论"
+        "HN 113 分 · 31 评论"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "dbac23fc743de97b",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.372,
+      "article_id": "08ba7c8f6f9e435d",
+      "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+      "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261220/6b275d3bc16d3.jpg?imageMogr2/quality/90",
+      "score": 5.684,
       "reasons": [
-        "社区热度 997 分"
+        "命中多重信号：发布/上线、融资/并购"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "d0c14dbf5a76a849",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
+      "article_id": "a176d07706b25a9c",
+      "title": "Edge AI Daily 早报（12月21日）",
+      "url": "https://www.tmtpost.com/8247253.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
       "image_url": null,
-      "score": 5.188,
+      "score": 5.642,
       "reasons": [
-        "官方来源，涉及融资/并购",
-        "官方一手来源",
-        "涉及融资/并购"
+        "命中多重信号：开源、安全、监管/政策"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "d28a5b66f5ed3121",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.136,
+      "article_id": "ff268284147f0ffc",
+      "title": "【钛晨报】事关房地产市场、养老金，韩文秀最新发声；国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞；国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联",
+      "url": "https://www.tmtpost.com/8247159.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
+      "image_url": "https://images.tmtpost.com/uploads/images/2026/12/a340e34ed6c3479715a1be2232ba47f2_1797788838.jpg",
+      "score": 5.616,
       "reasons": [
-        "社区热度 365 分"
+        "命中多重信号：融资/并购、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "23904829fbf7a2e6",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
+      "article_id": "c5f42d757978ef91",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "url": "https://sspai.com/post/121121",
+      "source_name": "少数派",
+      "source_name_en": "Sspai",
       "image_url": null,
-      "score": 5.115,
+      "score": 5.613,
       "reasons": [
-        "社区热度 199 分"
+        "命中多重信号：融资/并购、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
