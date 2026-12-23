@@ -1,13 +1,70 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261222T030729Z-edc455",
-  "last_run_at": "2026-12-22T03:07:29Z",
-  "last_success_at": "2026-12-22T03:07:29Z",
-  "total_articles": 2487,
+  "last_run_id": "20261223T015940Z-e6c0c4",
+  "last_run_at": "2026-12-23T01:59:40Z",
+  "last_success_at": "2026-12-23T01:59:40Z",
+  "total_articles": 2574,
   "source_count": 16,
   "success_rate_7d": 1.0,
   "window_days": 30,
   "highlights": [
+    {
+      "article_id": "f1669d3f937678eb",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "source_name": "量子位",
+      "source_name_en": "QbitAI",
+      "image_url": null,
+      "score": 5.98,
+      "reasons": [
+        "命中多重信号：安全、基准/榜单"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "3af358c9e8894f02",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.923,
+      "reasons": [
+        "社区热度 340 分",
+        "涉及发布/上线"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "f46b51d8dff24ca3",
+      "title": "离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉",
+      "url": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261222/6b2a5bbe7d864.jpg?imageMogr2/quality/90",
+      "score": 5.795,
+      "reasons": [
+        "命中多重信号：发布/上线、安全、监管/政策"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "5fa9adf81eab814d",
+      "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
+      "url": "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html",
+      "source_name": "雷锋网",
+      "source_name_en": "Leiphone",
+      "image_url": "https://static.leiphone.com/uploads/new/images/20261222/6b2a37b658733.png?imageView2/2/w/740",
+      "score": 5.741,
+      "reasons": [
+        "命中多重信号：发布/上线、基准/榜单"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
     {
       "article_id": "20c8fe844bd16de6",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
@@ -15,68 +72,9 @@
       "source_name": "TechCrunch AI",
       "source_name_en": "TechCrunch AI",
       "image_url": null,
-      "score": 6.189,
+      "score": 5.713,
       "reasons": [
         "命中多重信号：发布/上线、开源、融资/并购"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "2d694fa1cf99f9eb",
-      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
-      "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国 AI",
-      "source_name_en": "InfoQ China",
-      "image_url": null,
-      "score": 5.923,
-      "reasons": [
-        "2 个独立来源同时报道",
-        "涉及开源"
-      ],
-      "cluster_size": 2,
-      "independent_sources": 2
-    },
-    {
-      "article_id": "a0b22b1d6a72e845",
-      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-      "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source_name": "爱范儿",
-      "source_name_en": "iFanr",
-      "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/AI.jpg",
-      "score": 5.739,
-      "reasons": [
-        "命中多重信号：开源、融资/并购"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "f6cd6655a213e48d",
-      "title": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率",
-      "url": "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261221/6b28d8d82fd96.png?imageView2/2/w/740",
-      "score": 5.699,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "996a2b0ffaad8494",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source_name": "OpenAI News",
-      "source_name_en": "OpenAI News",
-      "image_url": null,
-      "score": 5.635,
-      "reasons": [
-        "官方来源，涉及安全",
-        "官方一手来源",
-        "涉及安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
