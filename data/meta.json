@@ -1,63 +1,21 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261224T021816Z-4bba4b",
-  "last_run_at": "2026-12-24T02:18:16Z",
+  "last_run_id": "20261225T021443Z-375eb9",
+  "last_run_at": "2026-12-25T02:14:43Z",
   "last_success_at": "2026-12-24T02:18:16Z",
-  "total_articles": 2602,
+  "total_articles": 2595,
   "source_count": 16,
-  "success_rate_7d": 1.0,
+  "success_rate_7d": 0.8571,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "f5393de42f40d358",
-      "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
-      "url": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261223/6b2b4ca864dd4.jpg?imageMogr2/quality/90",
-      "score": 5.643,
-      "reasons": [
-        "命中多重信号：发布/上线、基准/榜单"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "93688c0ca04e6ef5",
-      "title": "360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布",
-      "url": "https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
-      "source_name": "雷锋网",
-      "source_name_en": "Leiphone",
-      "image_url": "https://static.leiphone.com/uploads/new/images/20261223/6b2b44b7a4595.jpg?imageMogr2/quality/90",
-      "score": 5.632,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "62f4c1b3b3f50e3a",
-      "title": "Edge AI Daily 早报（12月24日）",
-      "url": "https://www.tmtpost.com/8251138.html",
-      "source_name": "钛媒体",
-      "source_name_en": "TMTPost",
+      "article_id": "82471ce787e82cd1",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "source_name": "量子位",
+      "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.619,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "843a1f5ddf16ecf7",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "source_name": "少数派",
-      "source_name_en": "Sspai",
-      "image_url": null,
-      "score": 5.614,
+      "score": 6.043,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
@@ -65,13 +23,56 @@
       "independent_sources": 1
     },
     {
-      "article_id": "444d07ec7e39fcb1",
-      "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅",
-      "url": "https://www.oschina.net/news/504505",
+      "article_id": "debce992689f9edc",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.655,
+      "reasons": [
+        "社区热度 1031 分",
+        "涉及开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "38147d7482cdf633",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "url": "https://sspai.com/post/121513",
+      "source_name": "少数派",
+      "source_name_en": "Sspai",
+      "image_url": null,
+      "score": 5.62,
+      "reasons": [
+        "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "9be72b63e99bcf6d",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "url": "https://www.solidot.org/story?sid=86251",
+      "source_name": "Solidot",
+      "source_name_en": "Solidot",
+      "image_url": null,
+      "score": 5.594,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "9c830c0745c118b8",
+      "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+      "url": "https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash",
       "source_name": "开源中国",
       "source_name_en": "OSChina",
       "image_url": null,
-      "score": 5.55,
+      "score": 5.391,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
