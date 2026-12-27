@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:05:22+00:00",
-  "run_id": "20261226T020522Z-5ba817",
+  "generated_at": "2026-12-27T01:16:35+00:00",
+  "run_id": "20261227T011635Z-1da926",
   "trigger": "cron",
   "offline": false,
   "overall": "partial",
-  "total_in_store": 2561,
-  "new_this_run": 68,
-  "deduped_this_run": 152,
+  "total_in_store": 2515,
+  "new_this_run": 27,
+  "deduped_this_run": 175,
   "window_days": 30,
   "health": {
-    "ok": 11,
-    "no_new": 4,
-    "parse_warning": 0,
+    "ok": 6,
+    "no_new": 8,
+    "parse_warning": 1,
     "stale": 0,
     "failed": 1,
-    "success_rate_7d": 0.7143
+    "success_rate_7d": 0.5714
   },
   "sources": [
     {
@@ -31,10 +31,10 @@
       "items_summary_dropped": 7,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 7,
-      "items_dup": 3,
-      "latest_published_at": "2026-12-25T07:33:54+00:00",
-      "duration_ms": 1720,
+      "items_new": 6,
+      "items_dup": 4,
+      "latest_published_at": "2026-12-26T06:31:51+00:00",
+      "duration_ms": 1439,
       "error": null
     },
     {
@@ -50,10 +50,10 @@
       "items_summary_dropped": 20,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 19,
-      "items_dup": 1,
-      "latest_published_at": "2026-12-26T02:01:13+00:00",
-      "duration_ms": 1072,
+      "items_new": 3,
+      "items_dup": 17,
+      "latest_published_at": "2026-12-26T09:54:43+00:00",
+      "duration_ms": 1416,
       "error": null
     },
     {
@@ -61,7 +61,7 @@
       "name": "雷锋网",
       "name_en": "Leiphone",
       "status": "failed",
-      "http_status": 502,
+      "http_status": 403,
       "items_seen": 0,
       "items_kept": 0,
       "items_filtered": 0,
@@ -72,14 +72,14 @@
       "items_new": 0,
       "items_dup": 0,
       "latest_published_at": null,
-      "duration_ms": 7304,
-      "error": "http_server：HTTP 502"
+      "duration_ms": 1147,
+      "error": "http_client：HTTP 403"
     },
     {
       "id": "oschina",
       "name": "开源中国",
       "name_en": "OSChina",
-      "status": "ok",
+      "status": "no_new",
       "http_status": 200,
       "items_seen": 50,
       "items_kept": 29,
@@ -88,29 +88,29 @@
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 3,
-      "items_dup": 26,
+      "items_new": 0,
+      "items_dup": 29,
       "latest_published_at": "2026-12-25T08:43:53+00:00",
-      "duration_ms": 1943,
+      "duration_ms": 4539,
       "error": null
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "name_en": "iFanr",
-      "status": "ok",
+      "status": "no_new",
       "http_status": 200,
       "items_seen": 20,
-      "items_kept": 12,
-      "items_filtered": 8,
+      "items_kept": 11,
+      "items_filtered": 9,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 20,
       "items_out_of_window": 0,
-      "items_new": 3,
-      "items_dup": 9,
+      "items_new": 0,
+      "items_dup": 11,
       "latest_published_at": "2026-12-26T01:00:00+00:00",
-      "duration_ms": 1093,
+      "duration_ms": 1295,
       "error": null
     },
     {
@@ -129,26 +129,26 @@
       "items_new": 0,
       "items_dup": 3,
       "latest_published_at": "2026-12-25T00:49:03+00:00",
-      "duration_ms": 986,
+      "duration_ms": 1197,
       "error": null
     },
     {
       "id": "solidot",
       "name": "Solidot",
       "name_en": "Solidot",
-      "status": "ok",
+      "status": "no_new",
       "http_status": 200,
       "items_seen": 20,
-      "items_kept": 9,
-      "items_filtered": 11,
+      "items_kept": 7,
+      "items_filtered": 13,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 2,
+      "items_new": 0,
       "items_dup": 7,
       "latest_published_at": "2026-12-25T09:16:33+00:00",
-      "duration_ms": 1148,
+      "duration_ms": 1286,
       "error": null
     },
     {
@@ -157,17 +157,17 @@
       "name_en": "TMTPost",
       "status": "ok",
       "http_status": 200,
-      "items_seen": 19,
+      "items_seen": 17,
       "items_kept": 7,
-      "items_filtered": 12,
+      "items_filtered": 10,
       "items_tz_corrected": 0,
-      "items_summary_dropped": 6,
-      "items_with_image": 11,
+      "items_summary_dropped": 4,
+      "items_with_image": 10,
       "items_out_of_window": 0,
-      "items_new": 7,
-      "items_dup": 0,
-      "latest_published_at": "2026-12-26T01:17:49+00:00",
-      "duration_ms": 2139,
+      "items_new": 5,
+      "items_dup": 2,
+      "latest_published_at": "2026-12-27T00:47:40+00:00",
+      "duration_ms": 2126,
       "error": null
     },
     {
@@ -186,7 +186,7 @@
       "items_new": 0,
       "items_dup": 20,
       "latest_published_at": "2026-12-23T00:00:00+00:00",
-      "duration_ms": 592,
+      "duration_ms": 486,
       "error": null
     },
     {
@@ -205,7 +205,7 @@
       "items_new": 0,
       "items_dup": 20,
       "latest_published_at": "2026-12-21T16:00:00+00:00",
-      "duration_ms": 184,
+      "duration_ms": 203,
       "error": null
     },
     {
@@ -221,17 +221,17 @@
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 1,
-      "items_dup": 19,
-      "latest_published_at": "2026-12-25T23:25:29+00:00",
-      "duration_ms": 49,
+      "items_new": 2,
+      "items_dup": 18,
+      "latest_published_at": "2026-12-26T21:30:32+00:00",
+      "duration_ms": 94,
       "error": null
     },
     {
       "id": "verge-ai",
       "name": "The Verge AI",
       "name_en": "The Verge AI",
-      "status": "ok",
+      "status": "no_new",
       "http_status": 200,
       "items_seen": 10,
       "items_kept": 10,
@@ -240,10 +240,10 @@
       "items_summary_dropped": 0,
       "items_with_image": 10,
       "items_out_of_window": 0,
-      "items_new": 1,
-      "items_dup": 9,
+      "items_new": 0,
+      "items_dup": 10,
       "latest_published_at": "2026-12-25T12:00:00+00:00",
-      "duration_ms": 39,
+      "duration_ms": 126,
       "error": null
     },
     {
@@ -262,7 +262,7 @@
       "items_new": 0,
       "items_dup": 10,
       "latest_published_at": "2026-12-24T10:00:00+00:00",
-      "duration_ms": 71,
+      "duration_ms": 176,
       "error": null
     },
     {
@@ -272,16 +272,16 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 30,
-      "items_kept": 9,
-      "items_filtered": 21,
+      "items_kept": 10,
+      "items_filtered": 20,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 6,
       "items_out_of_window": 0,
-      "items_new": 2,
-      "items_dup": 7,
-      "latest_published_at": "2026-12-25T15:45:33+00:00",
-      "duration_ms": 109,
+      "items_new": 1,
+      "items_dup": 9,
+      "latest_published_at": "2026-12-26T05:10:47+00:00",
+      "duration_ms": 110,
       "error": null
     },
     {
@@ -290,37 +290,37 @@
       "name_en": "Hacker News",
       "status": "ok",
       "http_status": 200,
-      "items_seen": 21,
-      "items_kept": 21,
+      "items_seen": 25,
+      "items_kept": 25,
       "items_filtered": 0,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 3,
-      "items_dup": 17,
-      "latest_published_at": "2026-12-25T20:26:59+00:00",
-      "duration_ms": 3453,
+      "items_new": 10,
+      "items_dup": 15,
+      "latest_published_at": "2026-12-26T23:38:35+00:00",
+      "duration_ms": 534,
       "error": null
     },
     {
       "id": "arxiv",
       "name": "arXiv cs.AI",
       "name_en": "arXiv cs.AI",
-      "status": "ok",
+      "status": "parse_warning",
       "http_status": 200,
-      "items_seen": 401,
-      "items_kept": 20,
+      "items_seen": 0,
+      "items_kept": 0,
       "items_filtered": 0,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 20,
+      "items_new": 0,
       "items_dup": 0,
-      "latest_published_at": "2026-12-25T05:00:00+00:00",
-      "duration_ms": 246,
-      "error": null
+      "latest_published_at": null,
+      "duration_ms": 90,
+      "error": "响应中没有任何条目（源格式可能已变）"
     }
   ],
   "highlights": [
@@ -331,9 +331,52 @@
       "source_name": "量子位",
       "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.934,
+      "score": 5.451,
       "reasons": [
         "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "51792dbb71571bf7",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.246,
+      "reasons": [
+        "命中多重信号：发布/上线、开源",
+        "HN 115 分 · 31 评论"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "a9af9ae6594c0b33",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.219,
+      "reasons": [
+        "社区热度 764 分"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "4983d90dfd5d110f",
+      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "url": "https://www.tmtpost.com/8253848.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
+      "image_url": "https://images.tmtpost.com/uploads/images/2026/12/680eb1ada7f91f33741579e450104097_1798254153.png",
+      "score": 5.187,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
@@ -345,52 +388,9 @@
       "source_name": "钛媒体",
       "source_name_en": "TMTPost",
       "image_url": null,
-      "score": 5.633,
+      "score": 5.15,
       "reasons": [
         "命中多重信号：发布/上线、基准/榜单、监管/政策"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "82471ce787e82cd1",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "source_name": "量子位",
-      "source_name_en": "QbitAI",
-      "image_url": null,
-      "score": 5.546,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "d259095bd86aa2f9",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.53,
-      "reasons": [
-        "2 个独立来源同时报道",
-        "HN 1270 分 · 748 评论"
-      ],
-      "cluster_size": 2,
-      "independent_sources": 2
-    },
-    {
-      "article_id": "077ab389beed187b",
-      "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
-      "url": "https://www.oschina.net/news/504550",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.405,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1

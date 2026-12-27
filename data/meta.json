@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261226T020522Z-5ba817",
-  "last_run_at": "2026-12-26T02:05:22Z",
+  "last_run_id": "20261227T011635Z-1da926",
+  "last_run_at": "2026-12-27T01:16:35Z",
   "last_success_at": "2026-12-24T02:18:16Z",
-  "total_articles": 2561,
+  "total_articles": 2515,
   "source_count": 16,
-  "success_rate_7d": 0.7143,
+  "success_rate_7d": 0.5714,
   "window_days": 30,
   "highlights": [
     {
@@ -15,9 +15,52 @@
       "source_name": "量子位",
       "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.934,
+      "score": 5.451,
       "reasons": [
         "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "51792dbb71571bf7",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.246,
+      "reasons": [
+        "命中多重信号：发布/上线、开源",
+        "HN 115 分 · 31 评论"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "a9af9ae6594c0b33",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.219,
+      "reasons": [
+        "社区热度 764 分"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "4983d90dfd5d110f",
+      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "url": "https://www.tmtpost.com/8253848.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
+      "image_url": "https://images.tmtpost.com/uploads/images/2026/12/680eb1ada7f91f33741579e450104097_1798254153.png",
+      "score": 5.187,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
       ],
       "cluster_size": 1,
       "independent_sources": 1
@@ -29,52 +72,9 @@
       "source_name": "钛媒体",
       "source_name_en": "TMTPost",
       "image_url": null,
-      "score": 5.633,
+      "score": 5.15,
       "reasons": [
         "命中多重信号：发布/上线、基准/榜单、监管/政策"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "82471ce787e82cd1",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "source_name": "量子位",
-      "source_name_en": "QbitAI",
-      "image_url": null,
-      "score": 5.546,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "d259095bd86aa2f9",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.53,
-      "reasons": [
-        "2 个独立来源同时报道",
-        "HN 1270 分 · 748 评论"
-      ],
-      "cluster_size": 2,
-      "independent_sources": 2
-    },
-    {
-      "article_id": "077ab389beed187b",
-      "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
-      "url": "https://www.oschina.net/news/504550",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.405,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
