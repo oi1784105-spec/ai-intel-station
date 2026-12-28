@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T01:16:35+00:00",
-  "run_id": "20261227T011635Z-1da926",
+  "generated_at": "2026-12-28T01:58:14+00:00",
+  "run_id": "20261228T015814Z-2bb851",
   "trigger": "cron",
   "offline": false,
   "overall": "partial",
-  "total_in_store": 2515,
-  "new_this_run": 27,
-  "deduped_this_run": 175,
+  "total_in_store": 2488,
+  "new_this_run": 40,
+  "deduped_this_run": 158,
   "window_days": 30,
   "health": {
-    "ok": 6,
-    "no_new": 8,
+    "ok": 10,
+    "no_new": 4,
     "parse_warning": 1,
     "stale": 0,
     "failed": 1,
-    "success_rate_7d": 0.5714
+    "success_rate_7d": 0.4286
   },
   "sources": [
     {
@@ -31,10 +31,10 @@
       "items_summary_dropped": 7,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 6,
-      "items_dup": 4,
-      "latest_published_at": "2026-12-26T06:31:51+00:00",
-      "duration_ms": 1439,
+      "items_new": 8,
+      "items_dup": 2,
+      "latest_published_at": "2026-12-27T04:35:02+00:00",
+      "duration_ms": 1555,
       "error": null
     },
     {
@@ -50,10 +50,10 @@
       "items_summary_dropped": 20,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 3,
-      "items_dup": 17,
-      "latest_published_at": "2026-12-26T09:54:43+00:00",
-      "duration_ms": 1416,
+      "items_new": 4,
+      "items_dup": 16,
+      "latest_published_at": "2026-12-27T12:26:01+00:00",
+      "duration_ms": 1341,
       "error": null
     },
     {
@@ -61,7 +61,7 @@
       "name": "雷锋网",
       "name_en": "Leiphone",
       "status": "failed",
-      "http_status": 403,
+      "http_status": null,
       "items_seen": 0,
       "items_kept": 0,
       "items_filtered": 0,
@@ -72,14 +72,14 @@
       "items_new": 0,
       "items_dup": 0,
       "latest_published_at": null,
-      "duration_ms": 1147,
-      "error": "http_client：HTTP 403"
+      "duration_ms": 5119,
+      "error": "connect：连接失败：[Errno -2] Name or service not known"
     },
     {
       "id": "oschina",
       "name": "开源中国",
       "name_en": "OSChina",
-      "status": "no_new",
+      "status": "ok",
       "http_status": 200,
       "items_seen": 50,
       "items_kept": 29,
@@ -88,67 +88,67 @@
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 0,
-      "items_dup": 29,
-      "latest_published_at": "2026-12-25T08:43:53+00:00",
-      "duration_ms": 4539,
+      "items_new": 4,
+      "items_dup": 25,
+      "latest_published_at": "2026-12-27T17:02:59+00:00",
+      "duration_ms": 4873,
       "error": null
     },
     {
       "id": "ifanr",
       "name": "爱范儿",
       "name_en": "iFanr",
-      "status": "no_new",
+      "status": "ok",
       "http_status": 200,
       "items_seen": 20,
-      "items_kept": 11,
-      "items_filtered": 9,
+      "items_kept": 10,
+      "items_filtered": 10,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 20,
       "items_out_of_window": 0,
-      "items_new": 0,
-      "items_dup": 11,
-      "latest_published_at": "2026-12-26T01:00:00+00:00",
-      "duration_ms": 1295,
+      "items_new": 1,
+      "items_dup": 9,
+      "latest_published_at": "2026-12-28T00:00:56+00:00",
+      "duration_ms": 1646,
       "error": null
     },
     {
       "id": "sspai",
       "name": "少数派",
       "name_en": "Sspai",
-      "status": "no_new",
+      "status": "ok",
       "http_status": 200,
       "items_seen": 10,
-      "items_kept": 3,
-      "items_filtered": 7,
+      "items_kept": 4,
+      "items_filtered": 6,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 0,
-      "items_dup": 3,
-      "latest_published_at": "2026-12-25T00:49:03+00:00",
-      "duration_ms": 1197,
+      "items_new": 2,
+      "items_dup": 2,
+      "latest_published_at": "2026-12-27T23:21:09+00:00",
+      "duration_ms": 1174,
       "error": null
     },
     {
       "id": "solidot",
       "name": "Solidot",
       "name_en": "Solidot",
-      "status": "no_new",
+      "status": "ok",
       "http_status": 200,
-      "items_seen": 20,
-      "items_kept": 7,
-      "items_filtered": 13,
+      "items_seen": 17,
+      "items_kept": 5,
+      "items_filtered": 12,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 0,
-      "items_dup": 7,
-      "latest_published_at": "2026-12-25T09:16:33+00:00",
-      "duration_ms": 1286,
+      "items_new": 2,
+      "items_dup": 3,
+      "latest_published_at": "2026-12-27T12:07:29+00:00",
+      "duration_ms": 1338,
       "error": null
     },
     {
@@ -157,17 +157,17 @@
       "name_en": "TMTPost",
       "status": "ok",
       "http_status": 200,
-      "items_seen": 17,
-      "items_kept": 7,
-      "items_filtered": 10,
+      "items_seen": 19,
+      "items_kept": 6,
+      "items_filtered": 13,
       "items_tz_corrected": 0,
-      "items_summary_dropped": 4,
-      "items_with_image": 10,
+      "items_summary_dropped": 7,
+      "items_with_image": 12,
       "items_out_of_window": 0,
-      "items_new": 5,
-      "items_dup": 2,
-      "latest_published_at": "2026-12-27T00:47:40+00:00",
-      "duration_ms": 2126,
+      "items_new": 6,
+      "items_dup": 0,
+      "latest_published_at": "2026-12-27T23:48:44+00:00",
+      "duration_ms": 2750,
       "error": null
     },
     {
@@ -186,7 +186,7 @@
       "items_new": 0,
       "items_dup": 20,
       "latest_published_at": "2026-12-23T00:00:00+00:00",
-      "duration_ms": 486,
+      "duration_ms": 723,
       "error": null
     },
     {
@@ -205,7 +205,7 @@
       "items_new": 0,
       "items_dup": 20,
       "latest_published_at": "2026-12-21T16:00:00+00:00",
-      "duration_ms": 203,
+      "duration_ms": 235,
       "error": null
     },
     {
@@ -221,10 +221,10 @@
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 2,
-      "items_dup": 18,
-      "latest_published_at": "2026-12-26T21:30:32+00:00",
-      "duration_ms": 94,
+      "items_new": 3,
+      "items_dup": 17,
+      "latest_published_at": "2026-12-27T22:15:00+00:00",
+      "duration_ms": 82,
       "error": null
     },
     {
@@ -243,7 +243,7 @@
       "items_new": 0,
       "items_dup": 10,
       "latest_published_at": "2026-12-25T12:00:00+00:00",
-      "duration_ms": 126,
+      "duration_ms": 142,
       "error": null
     },
     {
@@ -262,7 +262,7 @@
       "items_new": 0,
       "items_dup": 10,
       "latest_published_at": "2026-12-24T10:00:00+00:00",
-      "duration_ms": 176,
+      "duration_ms": 135,
       "error": null
     },
     {
@@ -272,16 +272,16 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 30,
-      "items_kept": 10,
-      "items_filtered": 20,
+      "items_kept": 11,
+      "items_filtered": 19,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
-      "items_with_image": 6,
+      "items_with_image": 4,
       "items_out_of_window": 0,
       "items_new": 1,
-      "items_dup": 9,
-      "latest_published_at": "2026-12-26T05:10:47+00:00",
-      "duration_ms": 110,
+      "items_dup": 10,
+      "latest_published_at": "2026-12-27T11:54:04+00:00",
+      "duration_ms": 160,
       "error": null
     },
     {
@@ -290,17 +290,17 @@
       "name_en": "Hacker News",
       "status": "ok",
       "http_status": 200,
-      "items_seen": 25,
-      "items_kept": 25,
+      "items_seen": 23,
+      "items_kept": 23,
       "items_filtered": 0,
       "items_tz_corrected": 0,
       "items_summary_dropped": 0,
       "items_with_image": 0,
       "items_out_of_window": 0,
-      "items_new": 10,
-      "items_dup": 15,
-      "latest_published_at": "2026-12-26T23:38:35+00:00",
-      "duration_ms": 534,
+      "items_new": 9,
+      "items_dup": 14,
+      "latest_published_at": "2026-12-28T00:07:54+00:00",
+      "duration_ms": 513,
       "error": null
     },
     {
@@ -319,21 +319,50 @@
       "items_new": 0,
       "items_dup": 0,
       "latest_published_at": null,
-      "duration_ms": 90,
+      "duration_ms": 105,
       "error": "响应中没有任何条目（源格式可能已变）"
     }
   ],
   "highlights": [
     {
-      "article_id": "9737b48625a1504d",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "article_id": "cbfeb43883fb86f4",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.865,
+      "reasons": [
+        "2 个独立来源同时报道",
+        "HN 66 分 · 70 评论"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "85401c192bd91232",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
       "source_name": "量子位",
       "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.451,
+      "score": 5.603,
       "reasons": [
         "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "534b9dd0ce738ce2",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "url": "https://sspai.com/post/121734",
+      "source_name": "少数派",
+      "source_name_en": "Sspai",
+      "image_url": null,
+      "score": 5.595,
+      "reasons": [
+        "命中多重信号：发布/上线、安全、监管/政策"
       ],
       "cluster_size": 1,
       "independent_sources": 1
@@ -354,43 +383,15 @@
       "independent_sources": 1
     },
     {
-      "article_id": "a9af9ae6594c0b33",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "article_id": "308ef73869abfa21",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.219,
+      "score": 5.037,
       "reasons": [
-        "社区热度 764 分"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "4983d90dfd5d110f",
-      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-      "url": "https://www.tmtpost.com/8253848.html",
-      "source_name": "钛媒体",
-      "source_name_en": "TMTPost",
-      "image_url": "https://images.tmtpost.com/uploads/images/2026/12/680eb1ada7f91f33741579e450104097_1798254153.png",
-      "score": 5.187,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "0c311e50d60acd2a",
-      "title": "Edge AI Daily 早报（12月26日）",
-      "url": "https://www.tmtpost.com/8253813.html",
-      "source_name": "钛媒体",
-      "source_name_en": "TMTPost",
-      "image_url": null,
-      "score": 5.15,
-      "reasons": [
-        "命中多重信号：发布/上线、基准/榜单、监管/政策"
+        "社区热度 180 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
