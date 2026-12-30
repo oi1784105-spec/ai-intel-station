@@ -1,82 +1,82 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261229T040911Z-5e9b27",
-  "last_run_at": "2026-12-29T04:09:11Z",
+  "last_run_id": "20261230T023056Z-7a993e",
+  "last_run_at": "2026-12-30T02:30:56Z",
   "last_success_at": "2026-12-24T02:18:16Z",
-  "total_articles": 2523,
+  "total_articles": 2571,
   "source_count": 16,
-  "success_rate_7d": 0.2857,
+  "success_rate_7d": 0.1429,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "3a75ff84b0cae533",
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "url": "https://www.qbitai.com/2026/12/519893.html",
-      "source_name": "量子位",
-      "source_name_en": "QbitAI",
-      "image_url": null,
-      "score": 5.897,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "174b930821be25d1",
-      "title": "US launches airstrikes on Cuba",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.849,
-      "reasons": [
-        "社区热度 939 分",
-        "涉及发布/上线"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "252875d15aab5936",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.777,
-      "reasons": [
-        "社区热度 285 分",
-        "涉及开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "94605790cd07c675",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.752,
-      "reasons": [
-        "社区热度 153 分",
-        "涉及安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "ce89e604bdf763c0",
-      "title": "OpenSSH 10.7 释出",
-      "url": "https://www.solidot.org/story?sid=86280",
+      "article_id": "29938411685f40ea",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "url": "https://www.solidot.org/story?sid=86291",
       "source_name": "Solidot",
       "source_name_en": "Solidot",
       "image_url": null,
-      "score": 5.545,
+      "score": 6.394,
       "reasons": [
-        "命中多重信号：发布/上线、安全"
+        "2 个独立来源同时报道",
+        "涉及发布/上线、安全"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "275a1740d585090f",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.869,
+      "reasons": [
+        "社区热度 698 分",
+        "涉及监管/政策"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "6766a1fcc3a8a8cb",
+      "title": "Opus 5.6 refuses to write Umber Finch",
+      "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.843,
+      "reasons": [
+        "2 个独立来源同时报道",
+        "HN 84 分 · 22 评论"
+      ],
+      "cluster_size": 2,
+      "independent_sources": 2
+    },
+    {
+      "article_id": "ab02893907c56d66",
+      "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+      "url": "https://www.oschina.net/news/504635",
+      "source_name": "开源中国",
+      "source_name_en": "OSChina",
+      "image_url": null,
+      "score": 5.54,
+      "reasons": [
+        "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "43e014d72ea55acb",
+      "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+      "url": "https://www.oschina.net/news/504633",
+      "source_name": "开源中国",
+      "source_name_en": "OSChina",
+      "image_url": null,
+      "score": 5.456,
+      "reasons": [
+        "命中多重信号：发布/上线、开源"
       ],
       "cluster_size": 1,
       "independent_sources": 1
