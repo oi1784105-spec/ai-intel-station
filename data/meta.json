@@ -1,27 +1,54 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261230T023056Z-7a993e",
-  "last_run_at": "2026-12-30T02:30:56Z",
+  "last_run_id": "20261231T021817Z-1e6db2",
+  "last_run_at": "2026-12-31T02:18:17Z",
   "last_success_at": "2026-12-24T02:18:16Z",
-  "total_articles": 2571,
+  "total_articles": 2576,
   "source_count": 16,
-  "success_rate_7d": 0.1429,
+  "success_rate_7d": 0.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "29938411685f40ea",
-      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-      "url": "https://www.solidot.org/story?sid=86291",
-      "source_name": "Solidot",
-      "source_name_en": "Solidot",
+      "article_id": "05a5bc65570964bd",
+      "title": "Edge AI Daily 早报（12月31日）",
+      "url": "https://www.tmtpost.com/8258761.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
       "image_url": null,
-      "score": 6.394,
+      "score": 5.615,
       "reasons": [
-        "2 个独立来源同时报道",
-        "涉及发布/上线、安全"
+        "命中多重信号：融资/并购、安全、监管/政策"
       ],
-      "cluster_size": 2,
-      "independent_sources": 2
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "93f832831a95620b",
+      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "source_name": "开源中国",
+      "source_name_en": "OSChina",
+      "image_url": null,
+      "score": 5.489,
+      "reasons": [
+        "命中多重信号：发布/上线、安全"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "a4aea2abf2b5ccb6",
+      "title": "Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断",
+      "url": "https://www.oschina.net/news/504645",
+      "source_name": "开源中国",
+      "source_name_en": "OSChina",
+      "image_url": null,
+      "score": 5.417,
+      "reasons": [
+        "命中多重信号：发布/上线、开源"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
     },
     {
       "article_id": "275a1740d585090f",
@@ -30,9 +57,9 @@
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.869,
+      "score": 5.383,
       "reasons": [
-        "社区热度 698 分",
+        "社区热度 721 分",
         "涉及监管/政策"
       ],
       "cluster_size": 1,
@@ -45,41 +72,13 @@
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.843,
+      "score": 5.35,
       "reasons": [
         "2 个独立来源同时报道",
-        "HN 84 分 · 22 评论"
+        "HN 89 分 · 22 评论"
       ],
       "cluster_size": 2,
       "independent_sources": 2
-    },
-    {
-      "article_id": "ab02893907c56d66",
-      "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
-      "url": "https://www.oschina.net/news/504635",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.54,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "43e014d72ea55acb",
-      "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
-      "url": "https://www.oschina.net/news/504633",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.456,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
     }
   ]
 }
