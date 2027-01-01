@@ -1,49 +1,35 @@
 {
   "schema_version": 1,
-  "last_run_id": "20261231T021817Z-1e6db2",
-  "last_run_at": "2026-12-31T02:18:17Z",
+  "last_run_id": "20270101T023124Z-887d3b",
+  "last_run_at": "2027-01-01T02:31:24Z",
   "last_success_at": "2026-12-24T02:18:16Z",
-  "total_articles": 2576,
+  "total_articles": 2537,
   "source_count": 16,
   "success_rate_7d": 0.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "05a5bc65570964bd",
-      "title": "Edge AI Daily 早报（12月31日）",
-      "url": "https://www.tmtpost.com/8258761.html",
-      "source_name": "钛媒体",
-      "source_name_en": "TMTPost",
+      "article_id": "de6278c472a998b4",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "url": "https://www.qbitai.com/2026/12/520088.html",
+      "source_name": "量子位",
+      "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.615,
+      "score": 5.477,
       "reasons": [
-        "命中多重信号：融资/并购、安全、监管/政策"
+        "命中多重信号：发布/上线、基准/榜单"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "93f832831a95620b",
-      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
-      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+      "article_id": "51d8ef287a36525b",
+      "title": "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台",
+      "url": "https://www.oschina.net/news/504676",
       "source_name": "开源中国",
       "source_name_en": "OSChina",
       "image_url": null,
-      "score": 5.489,
-      "reasons": [
-        "命中多重信号：发布/上线、安全"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "a4aea2abf2b5ccb6",
-      "title": "Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断",
-      "url": "https://www.oschina.net/news/504645",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.417,
+      "score": 5.354,
       "reasons": [
         "命中多重信号：发布/上线、开源"
       ],
@@ -51,34 +37,47 @@
       "independent_sources": 1
     },
     {
-      "article_id": "275a1740d585090f",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "article_id": "4ec137916908a673",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.383,
+      "score": 5.26,
       "reasons": [
-        "社区热度 721 分",
-        "涉及监管/政策"
+        "社区热度 1322 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
     },
     {
-      "article_id": "6766a1fcc3a8a8cb",
-      "title": "Opus 5.6 refuses to write Umber Finch",
-      "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "article_id": "51792dbb71571bf7",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.35,
+      "score": 5.246,
       "reasons": [
-        "2 个独立来源同时报道",
-        "HN 89 分 · 22 评论"
+        "命中多重信号：发布/上线、开源",
+        "HN 115 分 · 31 评论"
       ],
-      "cluster_size": 2,
-      "independent_sources": 2
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "90f724a692a382dd",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source_name": "Hacker News",
+      "source_name_en": "Hacker News",
+      "image_url": null,
+      "score": 5.177,
+      "reasons": [
+        "社区热度 606 分"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
     }
   ]
 }
