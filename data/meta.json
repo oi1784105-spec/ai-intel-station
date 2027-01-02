@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "last_run_id": "20270101T023124Z-887d3b",
-  "last_run_at": "2027-01-01T02:31:24Z",
+  "last_run_id": "20270102T022859Z-1739eb",
+  "last_run_at": "2027-01-02T02:28:59Z",
   "last_success_at": "2026-12-24T02:18:16Z",
-  "total_articles": 2537,
+  "total_articles": 2486,
   "source_count": 16,
   "success_rate_7d": 0.0,
   "window_days": 30,
   "highlights": [
     {
-      "article_id": "de6278c472a998b4",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "url": "https://www.qbitai.com/2026/12/520088.html",
+      "article_id": "43d55188dda4c681",
+      "title": "Edge AI Daily 早报（1月2日）",
+      "url": "https://www.tmtpost.com/8260236.html",
+      "source_name": "钛媒体",
+      "source_name_en": "TMTPost",
+      "image_url": null,
+      "score": 5.602,
+      "reasons": [
+        "命中多重信号：安全、监管/政策"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "dbf1153b1d024e69",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source_name": "arXiv cs.AI",
+      "source_name_en": "arXiv cs.AI",
+      "image_url": null,
+      "score": 5.502,
+      "reasons": [
+        "命中多重信号：基准/榜单、监管/政策"
+      ],
+      "cluster_size": 1,
+      "independent_sources": 1
+    },
+    {
+      "article_id": "95e3f58a24e9c842",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
       "source_name": "量子位",
       "source_name_en": "QbitAI",
       "image_url": null,
-      "score": 5.477,
+      "score": 5.46,
       "reasons": [
         "命中多重信号：发布/上线、基准/榜单"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "51d8ef287a36525b",
-      "title": "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台",
-      "url": "https://www.oschina.net/news/504676",
-      "source_name": "开源中国",
-      "source_name_en": "OSChina",
-      "image_url": null,
-      "score": 5.354,
-      "reasons": [
-        "命中多重信号：发布/上线、开源"
-      ],
-      "cluster_size": 1,
-      "independent_sources": 1
-    },
-    {
-      "article_id": "4ec137916908a673",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source_name": "Hacker News",
-      "source_name_en": "Hacker News",
-      "image_url": null,
-      "score": 5.26,
-      "reasons": [
-        "社区热度 1322 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
@@ -66,15 +66,15 @@
       "independent_sources": 1
     },
     {
-      "article_id": "90f724a692a382dd",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
+      "article_id": "32cc0a7aa8e26327",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
       "source_name": "Hacker News",
       "source_name_en": "Hacker News",
       "image_url": null,
-      "score": 5.177,
+      "score": 5.09,
       "reasons": [
-        "社区热度 606 分"
+        "社区热度 972 分"
       ],
       "cluster_size": 1,
       "independent_sources": 1
